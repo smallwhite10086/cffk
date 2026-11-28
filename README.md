@@ -183,17 +183,3 @@ bun run deploy            # 迁移、导入默认数据并部署
 
 ## 🙏 致谢
 
-CFFK 的持续演进离不开 [EdgeKey](https://github.com/34892002/edgeKey) 的协作者与社区反馈，感谢。
-
-感谢 [Linux.do](https://linux.do/) 与 [NodeSeek](https://www.nodeseek.com/) 社区的支持。
-
-感谢下列开源项目：
-
-- [BEpusdt](https://github.com/v03413/BEpusdt) — 加密货币交易支持
-- [HashPay](https://github.com/TGDash/HashPay) — 运行在 Cloudflare Workers 上的加密货币收款网关
-- [worker-mailer](https://github.com/zou-yu/worker-mailer) — Workers 环境 SMTP 邮件支持
-- [Cloudflare Workers](https://workers.cloudflare.com/) — 边缘计算平台
-
-## 🏝️ 社区交流
-- Telegram 群组：https://t.me/edgeKeyChannel
-- Telegram 频道：https://t.me/edgeKeyGroup
