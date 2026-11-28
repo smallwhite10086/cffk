@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/34892002/cffk/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/34892002/cffk" alt="License">
+  <a href="https://github.com/smallwhite10086/cffk/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/smallwhite10086/cffk" alt="License">
   </a>
-  <a href="https://github.com/34892002/cffk/stargazers">
-    <img src="https://img.shields.io/github/stars/34892002/cffk?style=flat-square&logo=github" alt="GitHub Stars">
+  <a href="https://github.com/smallwhite10086/cffk/stargazers">
+    <img src="https://img.shields.io/github/stars/smallwhite10086/cffk?style=flat-square&logo=github" alt="GitHub Stars">
   </a>
 </p>
 
@@ -72,7 +72,7 @@ CFFK 延续 EdgeKey 的 Cloudflare 全栈商城定位，并在现有能力上进
 
 ## 🚀 一键部署到 Cloudflare Workers
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/34892002/cffk)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/smallwhite10086/cffk)
 
 [查看 Cloudflare 部署图文教程](./docs/imgs/wiki/deploy.jpg)
 
@@ -99,7 +99,7 @@ CFFK 延续 EdgeKey 的 Cloudflare 全栈商城定位，并在现有能力上进
 一键部署会在你的 GitHub 账号下创建独立仓库。后续可使用 GitHub Actions 从上游仓库同步 CFFK 的最新版本。
 
 > [!IMPORTANT]
-> 出于 GitHub 安全限制，一键部署创建的仓库**不会自动包含 GitHub Actions 工作流**。请先在你的仓库中手动创建 `.github/workflows/update-cffk.yml`，并复制本项目的 [更新工作流内容](https://github.com/34892002/cffk/blob/main/.github/workflows/update-cffk.yml) 后提交。
+> 出于 GitHub 安全限制，一键部署创建的仓库**不会自动包含 GitHub Actions 工作流**。请先在你的仓库中手动创建 `.github/workflows/update-cffk.yml`，并复制本项目的 [更新工作流内容](https://github.com/smallwhite10086/cffk/blob/main/.github/workflows/update-cffk.yml) 后提交。
 
 首次添加完成后：
 
